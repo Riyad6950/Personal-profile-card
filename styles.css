@@ -1,0 +1,143 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Ubuntu", sans-serif;
+}
+body {
+  background: rgb(11, 98, 73);
+}
+.div-1 {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.BOX {
+  width: 350px;
+  background-color: rgb(248, 244, 244);
+  height: 430px;
+  border-radius: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 0px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.img-box {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: aqua;
+  flex-direction: column;
+  position: relative;
+  top: -50px;
+  border-radius: 35px 35px 0 0;
+  background: #21d1d1;
+  background: linear-gradient(
+    90deg,
+    rgba(33, 209, 209, 1) 0%,
+    rgba(26, 98, 145, 1) 100%,
+    rgba(237, 221, 83, 1) 100%
+  );
+}
+
+.my-image {
+  margin-top: 20px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgb(57, 126, 204);
+  position: relative;
+  top: 50px;
+}
+.text-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.name {
+  margin-top: 35px;
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(46, 45, 45);
+}
+.social {
+  margin-top: px;
+  padding: 6px 5px;
+  border-radius: 50%;
+  margin-right: 2px;
+}
+
+.facebook {
+  background-color: rgb(59, 89, 152);
+  color: white;
+
+  margin-right: 15px;
+  cursor: pointer;
+}
+.twitter {
+  background-color: rgb(29, 161, 242);
+  color: white;
+  margin-right: 15px;
+  cursor: pointer;
+}
+.instagram {
+  background-color: rgb(193, 53, 132);
+  color: white;
+  cursor: pointer;
+}
+.linkedin {
+  background-color: rgb(0, 119, 181);
+  color: white;
+  margin-right: 15px;
+  cursor: pointer;
+}
+.buttons {
+  margin-top: 25px;
+}
+.btn-1 {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(57, 126, 204);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-right: 5px;
+  transition: 0.3s;
+}
+.btn-1:hover {
+  background-color: rgb(33, 33, 228);
+}
+.btn-2 {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(57, 126, 204);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn-2:hover {
+  background-color: rgb(33, 33, 228);
+}
+.icons {
+  margin-top: 25px;
+}
+.like-comment-share {
+  padding-right: 12.5px;
+  padding-left: 12.5px;
+  border-right: solid 2px rgb(182, 178, 178);
+}
+.share {
+  border-right: none;
+}
